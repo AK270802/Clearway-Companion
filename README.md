@@ -39,3 +39,7 @@ This is not good enough to rely on for safety. It needs far more labelled data, 
 - Evaluate one detection model on a held-out set and time it on the Raspberry Pi.
 - Environment mapping (SLAM) and directional guidance.
 - Better distance estimation.
+
+## License
+
+Copyright (c) 2024 Akshay Vijay Panchal. Released under the [GNU AGPL-3.0](LICENSE).
