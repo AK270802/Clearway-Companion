@@ -13,6 +13,15 @@ flowchart LR
 **Hardware:** Raspberry Pi 4, camera, ultrasonic sensor, PIR sensor, vibration motor  
 **Software:** Python, picamera2, gTTS, hosted detection model; YOLOv8 training notebook
 
+## Setup
+
+The detection script runs on a Raspberry Pi with the hardware above and needs `picamera2`, `roboflow`, `ultralytics`, `opencv-python`, `gTTS` and `pygame`.
+
+```bash
+export ROBOFLOW_API_KEY=your-key
+python sub_process_v2.py
+```
+
 ## Evaluation
 
 The paper reports qualitative testing only. It describes YOLOv4 running on the device, while the code here calls a hosted model and the notebook trains YOLOv8. The figures below are not from the paper.

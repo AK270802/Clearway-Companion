@@ -1,3 +1,4 @@
+import os
 import torch
 import torchvision.transforms as transforms
 import yaml
@@ -33,7 +34,7 @@ with open(data_yaml_path, "r") as file:
 class_names = data["names"]
 
 #Model
-rf = Roboflow(api_key="REDACTED")
+rf = Roboflow(api_key=os.environ["ROBOFLOW_API_KEY"])
 project = rf.workspace("object-detection-of-college").project("outdoor-navigation")
 model = project.version(1, local="http://localhost:9001/").model
 
